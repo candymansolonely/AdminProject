@@ -1,0 +1,17 @@
+{
+  "api": {
+    "baseUrl": "http://192.168.18.92:30041/api",
+    "identityBackendUrl": "https://identity-be.pmr.vn/api"
+  },
+  "cookie": {
+    "identity": "msa.idsrv.session",
+    "msa": ".MSC_AUTHENTICATION"
+  },
+  "projectTitle": "HL7Gateway",
+  "favicon": "assets/images/favicon.ico",
+  "oauth": null,
+  "supabase": {
+    "url": "https://pacssupabase.pmr.vn",
+    "key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYW5vbiIsImlzcyI6InN1cGFiYXNlIiwiaWF0IjoxNzYxNjcwODAwLCJleHAiOjE5MTk0MzcyMDB9.kqX6dFH2TkVxdMrSH9YnIMPsZPF3xdoQ1Ui3z7eWta8"
+  }
+}

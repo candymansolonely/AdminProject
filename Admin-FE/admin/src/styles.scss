@@ -1,0 +1,12 @@
+/* You can add global styles to this file, and also import other style files */
+@use './assets/custom-scss/font.scss';
+@use 'common-lib/src/lib/layout/styles/custom.scss';
+@import "quill/dist/quill.core.css";
+@import "quill/dist/quill.snow.css";
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  line-height: normal;
+}
+html {
+  font-size: 13px;
+}
